@@ -1,0 +1,229 @@
+.sell-feild {
+  width: 92%;
+  max-width: 1200px;
+  margin: 36px auto 60px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 40px;
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.sell-text {
+  color: var(--primary-darker);
+}
+
+.main-text-sce {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.main-text-sce h3 {
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1.2px;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.main-text-sce h1 {
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.main-text-sce p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+
+.main-text-sce img {
+  width: 100%;
+  max-width: 380px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  padding: 12px;
+  box-shadow: var(--shadow-sm);
+  margin-top: 8px;
+}
+
+.sell-feild form {
+  width: 100%;
+  max-width: 500px;
+  justify-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px 28px;
+  background: linear-gradient(145deg, #16a34a 0%, #15803d 100%);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.sell-feild form > p:first-of-type {
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.sell-presets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.sell-feild form button.sell-preset-btn {
+  width: auto;
+  margin: 0;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: none;
+}
+
+.sell-feild form button.sell-preset-btn:hover {
+  background: #ffffff;
+  color: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.sell-feild form p.err-msg {
+  font-size: 0.84rem;
+  color: #991b1b;
+  background: #fef2f2;
+  border-left: 3px solid #dc2626;
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: left;
+  padding: 7px 12px;
+  animation: slideDown 0.2s ease-out;
+}
+
+.sell-feild form input[type="text"],
+.sell-feild form textarea,
+.sell-feild form input[type="file"] {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  background-color: #ffffff;
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.sell-feild form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.sell-feild form input[type="text"]:focus,
+.sell-feild form textarea:focus {
+  border-color: #86efac;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.25);
+  outline: none;
+}
+
+.sell-feild form button {
+  width: 100%;
+  padding: 13px 20px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  cursor: pointer;
+  background-color: #ffffff;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.sell-feild form button:hover:not(:disabled) {
+  background-color: var(--primary-soft);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.sell-feild form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+dialog {
+  width: min(360px, 90vw);
+  border-radius: var(--radius-md);
+  border: none;
+  box-shadow: var(--shadow-lg);
+  padding: 24px 20px;
+  margin: auto;
+  animation: scaleIn 0.25s ease-out;
+}
+
+dialog::backdrop {
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+dialog p {
+  text-align: center;
+  margin: 12px 0 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+dialog button {
+  display: inline-block;
+  border-radius: 10px;
+  border: none;
+  padding: 9px 18px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  cursor: pointer;
+  background: #ffffff;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+dialog button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.icon {
+  font-size: 2.5em;
+  color: #ffffff;
+}
+
+.icon * {
+  display: block;
+  margin: 4px auto;
+}
+
+@media (max-width: 900px) {
+  .sell-feild {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .main-text-sce {
+    align-items: center;
+    text-align: center;
+  }
+}
