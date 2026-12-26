@@ -4,6 +4,12 @@
 
 ---
 
+## Live Deployment
+- **Backend API (Vercel):** https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app
+  - Example endpoint: https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app/api/posts
+
+---
+
 ## Key Features
 - **Marketplace (`/buy` & `/sell`):** Search and filter recyclable listings by material, quantity, or location; upload material images (Firebase Storage with inline base64 fallback); mark listings as **Available / Sold** or delete them from your profile.
 - **Authentication & Security:**
@@ -22,7 +28,7 @@
 - **Frontend (`frontend/`):** React 18, Vite, React Router v6, React Hook Form, React Icons, Leaflet / React-Leaflet.
 - **Backend (`backend/`):** Next.js 14 (App Router), MongoDB Node.js Driver, Nodemailer (Gmail SMTP).
 - **Database:** MongoDB Atlas (`wasteuserdtabase`).
-- **Deployment:** Vercel (separate frontend & backend projects).
+- **Hosting:** Vercel (separate `frontend` and `backend` projects from this repository).
 
 ---
 
@@ -33,11 +39,18 @@ Project/
 │   ├── app/api/            # adduser, user, forgot-password, posts, sendqurey, contact
 │   ├── app/lib/            # mongodb.js, mail.js, auth.js, rateLimit.js
 │   └── .env.example
+<<<<<<< HEAD
 ├── frontend/               # React + Vite SPA (port 5173)
 │   ├── public/             # Hero slider banners & logo
 │   ├── src/                # Pages, components, CSS design system, DataContext
 │   └── vercel.json         # SPA rewrite rules for Vercel
 
+=======
+└── frontend/               # React + Vite SPA (port 5173)
+    ├── public/             # Hero slider banners & logo
+    ├── src/                # Pages, components, CSS design system, DataContext
+    └── vercel.json         # SPA rewrite rules for Vercel
+>>>>>>> cb65476 (Add live Vercel backend link to README and exclude HANDOVER.md)
 ```
 
 ---
@@ -60,7 +73,11 @@ cd frontend
 npm install
 npm run dev
 ```
+<<<<<<< HEAD
 The frontend runs at `http://localhost:5173`. Set `VITE_API_BASE` when deploying to point to your live backend URL.
 
 ---
 
+=======
+The frontend runs at `http://localhost:5173`. Set `VITE_API_BASE` when deploying to point to your live backend URL (`https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app`).
+>>>>>>> cb65476 (Add live Vercel backend link to README and exclude HANDOVER.md)
