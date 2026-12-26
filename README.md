@@ -5,9 +5,9 @@
 ---
 
 ## Live Deployment
-- **Frontend (Vercel):** https://recycle-rally-phi.vercel.app/
-- **Backend API (Vercel):** https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app
-  - Example endpoint: https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app/api/posts
+- **Frontend (Vercel):** https://recycle-rally-phi.vercel.app/ (latest deployment: https://recycle-rally-9p496vdbv-keerthana764s-projects.vercel.app/)
+- **Backend API (Vercel):** https://recycle-rally.vercel.app
+  - Example endpoint: https://recycle-rally.vercel.app/api/posts
 
 ---
 
@@ -80,5 +80,5 @@ The frontend runs at `http://localhost:5173`. Set `VITE_API_BASE` when deploying
 ---
 
 =======
-The frontend runs at `http://localhost:5173`. Set `VITE_API_BASE` when deploying to point to your live backend URL (`https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app`).
+The frontend runs at `http://localhost:5173`. Set `VITE_API_BASE` when deploying to point to your live backend URL (`https://recycle-rally.vercel.app`).
 >>>>>>> cb65476 (Add live Vercel backend link to README and exclude HANDOVER.md)
