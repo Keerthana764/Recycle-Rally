@@ -5,6 +5,7 @@
 ---
 
 ## Live Deployment
+- **Frontend (Vercel):** https://recycle-rally-phi.vercel.app/
 - **Backend API (Vercel):** https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app
   - Example endpoint: https://recycle-rally-4ykk80p1y-keerthana764s-projects.vercel.app/api/posts
 
